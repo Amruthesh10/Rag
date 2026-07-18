@@ -22,7 +22,7 @@ sentence-transformers
 # Document Loaders dependencies
 
 pypdf
-unstructured
+# unstructured
 beautifulsoup4
 lxml
 
